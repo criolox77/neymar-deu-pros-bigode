@@ -1,0 +1,7 @@
+{
+  "name": "Neymar Green Yellow",
+  "author": "criolox77",
+  "version": "1.0",
+  "description": "Tema verde e amarelo Hydra",
+  "cssPath": "theme.css"
+}

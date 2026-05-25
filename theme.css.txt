@@ -1,0 +1,629 @@
+/*
+========================================
+      HYDRA GREEN/YELLOW NEON
+========================================
+*/
+
+body {
+    margin: 0;
+    color: #ffffff;
+    font-family: "Segoe UI", Arial, sans-serif;
+    overflow: hidden;
+}
+
+/* ========================================
+                CORES
+======================================== */
+
+:root {
+
+    --green:
+    #00ff88;
+
+    --yellow:
+    #ffe600;
+
+    --green-soft:
+    rgba(0,255,136,0.18);
+
+    --yellow-soft:
+    rgba(255,230,0,0.18);
+
+    --dark:
+    rgba(0,0,0,0.74);
+}
+
+/* ========================================
+                ANIMAÇÃO
+======================================== */
+
+* {
+
+    transition:
+    background 0.25s ease,
+    box-shadow 0.25s ease,
+    transform 0.20s ease,
+    border 0.25s ease,
+    color 0.25s ease;
+}
+
+/* ========================================
+                WALLPAPER
+======================================== */
+
+#root {
+
+    background:
+    linear-gradient(
+        rgba(0,0,0,0.38),
+        rgba(5,12,5,0.58)
+    ),
+    url("https://i.makeagif.com/media/7-30-2022/NaI48S.gif");
+
+    background-size:
+    cover !important;
+
+    background-position:
+    center center !important;
+
+    background-repeat:
+    no-repeat !important;
+
+    background-color:
+    #050505 !important;
+
+    animation:
+    wallpaperZoom 18s ease-in-out infinite alternate;
+}
+
+@keyframes wallpaperZoom {
+
+    from {
+        background-size: 100%;
+    }
+
+    to {
+        background-size: 106%;
+    }
+}
+
+/* ========================================
+            REMOVE FUNDOS
+======================================== */
+
+.container__content,
+.bottom-panel {
+
+    background:
+    transparent !important;
+}
+
+/* ========================================
+                HEADER
+======================================== */
+
+.header {
+
+    position:
+    relative !important;
+
+    height:
+    72px !important;
+
+    background:
+    rgba(0,0,0,0.56) !important;
+
+    backdrop-filter:
+    blur(14px) !important;
+
+    border-bottom:
+    1px solid rgba(0,255,120,0.08) !important;
+
+    box-shadow:
+    0 0 18px rgba(255,230,0,0.05);
+}
+
+/* ========================================
+            TOP BAR
+======================================== */
+
+.title-bar {
+
+    background:
+    rgba(0,0,0,0.46) !important;
+
+    backdrop-filter:
+    blur(12px) !important;
+
+    border-bottom:
+    1px solid rgba(255,255,255,0.02) !important;
+}
+
+/* ========================================
+            BARRA PESQUISA
+======================================== */
+
+.header__search,
+.text-field-container__text-field--dark,
+.text-field-container__text-field--primary {
+
+    position:
+    absolute !important;
+
+    left:
+    50% !important;
+
+    top:
+    50% !important;
+
+    transform:
+    translate(-50%, -50%) !important;
+
+    width:
+    430px !important;
+
+    background:
+    rgba(0,0,0,0.76) !important;
+
+    border:
+    1px solid rgba(0,255,120,0.22) !important;
+
+    border-radius:
+    20px !important;
+
+    color:
+    white !important;
+
+    backdrop-filter:
+    blur(12px);
+
+    box-shadow:
+    0 0 18px rgba(0,255,120,0.12),
+    0 0 12px rgba(255,230,0,0.08) !important;
+}
+
+/* HOVER PESQUISA */
+
+.header__search:hover,
+.text-field-container__text-field--dark:hover,
+.text-field-container__text-field--primary:hover {
+
+    border:
+    1px solid rgba(255,230,0,0.34) !important;
+
+    box-shadow:
+    0 0 24px rgba(255,230,0,0.14),
+    0 0 20px rgba(0,255,120,0.18) !important;
+}
+
+/* ========================================
+                PERFIL
+======================================== */
+
+.user-profile,
+.profile-avatar,
+.profile-name {
+
+    position:
+    absolute !important;
+
+    right:
+    18px !important;
+
+    top:
+    50% !important;
+
+    transform:
+    translateY(-50%) !important;
+
+    z-index:
+    999 !important;
+
+    color:
+    #dfff57 !important;
+
+    font-weight:
+    700 !important;
+
+    text-shadow:
+    0 0 10px rgba(255,230,0,0.18);
+}
+
+/* ========================================
+                SIDEBAR
+======================================== */
+
+.sidebar {
+
+    background:
+    linear-gradient(
+        to bottom,
+        rgba(0,0,0,0.78),
+        rgba(0,15,5,0.68)
+    ) !important;
+
+    backdrop-filter:
+    blur(14px) !important;
+
+    border-right:
+    1px solid rgba(255,230,0,0.08) !important;
+
+    box-shadow:
+    0 0 25px rgba(0,255,120,0.08);
+
+    width:
+    82px !important;
+
+    padding-top:
+    8px !important;
+
+    overflow:
+    hidden !important;
+}
+
+/* ========================================
+      REMOVE BUGS/LINHAS
+======================================== */
+
+.sidebar::before,
+.sidebar::after,
+.sidebar *::before,
+.sidebar *::after {
+
+    background:
+    transparent !important;
+
+    border:
+    none !important;
+
+    box-shadow:
+    none !important;
+
+    background-image:
+    none !important;
+}
+
+/* ========================================
+            TÍTULOS MENU
+======================================== */
+
+.sidebar-section-title,
+.sidebar__section-title,
+.sidebar h2,
+.sidebar .title-small {
+
+    display:
+    block !important;
+
+    color:
+    rgba(220,255,120,0.70) !important;
+
+    font-size:
+    11px !important;
+
+    letter-spacing:
+    1px !important;
+
+    margin-left:
+    12px !important;
+
+    margin-top:
+    14px !important;
+
+    margin-bottom:
+    10px !important;
+}
+
+/* ========================================
+            REMOVE LINHAS
+======================================== */
+
+.sidebar hr,
+.sidebar .separator,
+.sidebar .divider,
+.sidebar__divider,
+.sidebar .simplebar-track,
+.sidebar .simplebar-scrollbar {
+
+    display:
+    none !important;
+
+    opacity:
+    0 !important;
+}
+
+/* ========================================
+        BOTÕES SIDEBAR
+======================================== */
+
+.sidebar button,
+.sidebar a,
+.sidebar .sidebar__menu-item {
+
+    border-radius:
+    14px !important;
+
+    margin-bottom:
+    6px !important;
+
+    transition:
+    0.25s ease;
+
+    background:
+    transparent !important;
+
+    border:
+    none !important;
+}
+
+/* HOVER */
+
+.sidebar button:hover,
+.sidebar a:hover {
+
+    background:
+    linear-gradient(
+        135deg,
+        rgba(0,255,120,0.16),
+        rgba(255,230,0,0.14)
+    ) !important;
+
+    box-shadow:
+    0 0 18px rgba(0,255,120,0.18),
+    0 0 12px rgba(255,230,0,0.14) !important;
+
+    transform:
+    translateX(3px) scale(1.03);
+}
+
+/* ========================================
+                ÍCONES
+======================================== */
+
+svg,
+.sidebar svg,
+.header svg {
+
+    width:
+    18px !important;
+
+    height:
+    18px !important;
+
+    color:
+    #7dff7d !important;
+
+    filter:
+    drop-shadow(0 0 6px rgba(0,255,120,0.18));
+}
+
+/* ========================================
+            CARDS
+======================================== */
+
+.game-item,
+.settings__content,
+.catalogue__filters-container,
+.friends-box__box,
+.user-stats__box,
+.recent-games__box,
+.settings-download-sources__item,
+.download-group__item {
+
+    background:
+    rgba(8,8,8,0.62) !important;
+
+    border:
+    1px solid rgba(0,255,120,0.10) !important;
+
+    border-radius:
+    16px !important;
+
+    backdrop-filter:
+    blur(10px);
+
+    box-shadow:
+    0 0 12px rgba(0,255,120,0.08),
+    0 0 10px rgba(255,230,0,0.05) !important;
+
+    transition:
+    0.25s ease;
+}
+
+/* HOVER CARDS */
+
+.game-item:hover {
+
+    border:
+    1px solid rgba(255,230,0,0.24) !important;
+
+    box-shadow:
+    0 0 28px rgba(0,255,120,0.18),
+    0 0 18px rgba(255,230,0,0.16) !important;
+
+    transform:
+    scale(1.03) translateY(-2px);
+}
+
+/* ========================================
+                BOTÕES
+======================================== */
+
+.button,
+.button--outline,
+.home__buttons-list button {
+
+    background:
+    rgba(0,0,0,0.72) !important;
+
+    border:
+    1px solid rgba(0,255,120,0.14) !important;
+
+    backdrop-filter:
+    blur(10px) !important;
+
+    box-shadow:
+    0 0 10px rgba(0,255,120,0.08) !important;
+
+    border-radius:
+    14px !important;
+
+    color:
+    white !important;
+}
+
+/* HOVER BOTÕES */
+
+.button:hover,
+.button--outline:hover,
+.home__buttons-list button:hover {
+
+    background:
+    linear-gradient(
+        135deg,
+        rgba(0,255,120,0.14),
+        rgba(255,230,0,0.10)
+    ) !important;
+
+    border:
+    1px solid rgba(255,230,0,0.24) !important;
+
+    box-shadow:
+    0 0 22px rgba(0,255,120,0.16),
+    0 0 16px rgba(255,230,0,0.14) !important;
+
+    transform:
+    scale(1.04);
+}
+
+/* ========================================
+                TEXTOS
+======================================== */
+
+.sidebar,
+.header,
+button,
+span,
+p,
+h1,
+h2,
+h3,
+h4 {
+
+    color:
+    #ffffff !important;
+
+    font-family:
+    "Segoe UI Semibold", sans-serif !important;
+
+    letter-spacing:
+    0.3px;
+}
+
+/* ========================================
+                TÍTULOS
+======================================== */
+
+h1,
+h2,
+h3,
+h4 {
+
+    text-shadow:
+    0 0 8px rgba(0,255,120,0.08);
+}
+
+/* ========================================
+            MODAIS
+======================================== */
+
+.modal,
+.edit-profile-modal,
+.profile-content,
+.settings__content {
+
+    background:
+    rgba(8,8,8,0.95) !important;
+
+    border:
+    1px solid rgba(0,255,120,0.05) !important;
+
+    border-radius:
+    18px !important;
+
+    overflow:
+    hidden !important;
+
+    backdrop-filter:
+    blur(14px);
+}
+
+/* ========================================
+                INPUTS
+======================================== */
+
+input,
+textarea {
+
+    background:
+    rgba(15,15,15,0.88) !important;
+
+    border:
+    1px solid rgba(220,255,120,0.08) !important;
+
+    color:
+    white !important;
+
+    border-radius:
+    12px !important;
+}
+
+/* ========================================
+                BOTTOM
+======================================== */
+
+.bottom-panel {
+
+    background:
+    rgba(0,0,0,0.24) !important;
+
+    backdrop-filter:
+    blur(8px);
+}
+
+/* ========================================
+            SCROLLBAR
+======================================== */
+
+::-webkit-scrollbar {
+
+    width:
+    7px;
+}
+
+::-webkit-scrollbar-thumb {
+
+    background:
+    linear-gradient(
+        to bottom,
+        #00ff88,
+        #ffe600
+    );
+
+    border-radius:
+    20px;
+}
+
+/* ========================================
+        REMOVE LINHAS BUGADAS
+======================================== */
+
+.modal *,
+.profile-content * {
+
+    box-sizing:
+    border-box !important;
+
+    border-color:
+    transparent !important;
+}
